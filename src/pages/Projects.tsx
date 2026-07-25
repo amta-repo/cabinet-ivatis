@@ -14,6 +14,9 @@ import formationSauvegarde4 from "@/assets/activities/formation-sauvegarde-4.jpg
 import auditGolden from "@/assets/activities/audit-golden.jpg";
 import auditGolden2 from "@/assets/activities/audit-golden-2.jpg";
 import auditEnvironnemental from "@/assets/activities/audit-environnemental.jpg";
+import auditOryx1 from "@/assets/activities/audit-oryx-1.jpg";
+import auditOryx2 from "@/assets/activities/audit-oryx-2.jpg";
+import auditOryx3 from "@/assets/activities/audit-oryx-3.jpg";
 import formationSecurisme3 from "@/assets/activities/formation-securisme-3.jpg";
 import formationSecurisme4 from "@/assets/activities/formation-securisme-4.jpg";
 import formationSecurisme5 from "@/assets/activities/formation-securisme-5.jpg";

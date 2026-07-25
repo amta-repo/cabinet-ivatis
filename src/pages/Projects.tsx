@@ -35,6 +35,13 @@ import btpTerrain from "@/assets/activities/btp-terrain.jpg";
 import energieStation from "@/assets/activities/energie-station.jpg";
 import fieldConsultation from "@/assets/activities/field-consultation.jpg";
 import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
+import vivalait1 from "@/assets/activities/vivalait-1.jpg.asset.json";
+import vivalait2 from "@/assets/activities/vivalait-2.jpg.asset.json";
+import vivalait3 from "@/assets/activities/vivalait-3.jpg.asset.json";
+import cimentBenin1 from "@/assets/activities/ciment-benin-1.jpg.asset.json";
+import cimentBenin2 from "@/assets/activities/ciment-benin-2.jpg.asset.json";
+import cimentBenin3 from "@/assets/activities/ciment-benin-3.jpg.asset.json";
+import cimentBenin4 from "@/assets/activities/ciment-benin-4.jpg.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },

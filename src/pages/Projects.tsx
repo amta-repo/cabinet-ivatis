@@ -46,6 +46,9 @@ const fadeUp = {
 };
 
 const projects = [
+  { image: auditOryx2, title: "Audit Environnemental et Social — ORYX GAS", category: "Environnement", location: "Terminal de Cotonou", description: "Audit environnemental et social des installations ORYX GAS au Terminal de Cotonou : inspection des cuves, tuyauteries et dispositifs de sécurité." },
+  { image: auditOryx1, title: "Audit HSE — ORYX GAS (Salle Technique)", category: "Environnement", location: "Cotonou", description: "Inspection des équipements de ventilation et systèmes techniques dans le cadre de l'audit environnemental et social ORYX GAS." },
+  { image: auditOryx3, title: "Audit Sécurité — Terminal ORYX Cotonou", category: "Environnement", location: "Cotonou", description: "Évaluation des règles générales de sécurité et conformité HSE au Terminal ORYX GAS de Cotonou." },
   { image: auditGolden, title: "Audit Environnemental — Golden Tulip Le Diplomate", category: "Environnement", location: "Cotonou", description: "Audit environnemental complet de l'hôtel Golden Tulip Le Diplomate avec recommandations de conformité." },
   // { image: auditGolden2, title: "Audit de Conformité — Golden Tulip", category: "Environnement", location: "Cotonou", description: "Réunion de restitution et recommandations de conformité environnementale et sociale." },
   { image: auditBetra, title: "Audit Environnemental — Société BETRA", category: "Environnement", location: "Bénin", description: "Audit environnemental de la Société BETRA SARL, évaluation des installations industrielles." },

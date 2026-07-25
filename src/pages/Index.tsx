@@ -15,6 +15,7 @@ import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
 import auditGolden from "@/assets/activities/audit-golden.jpg";
 import formationSauvegarde from "@/assets/activities/formation-sauvegarde.jpg";
 import environnement1 from "@/assets/activities/environnement-1.jpg";
+import auditOryx2 from "@/assets/activities/audit-oryx-2.jpg";
 import reunionGolden from "@/assets/activities/reunion-golden.jpg";
 import topoTerrain from "@/assets/activities/topo-terrain.jpg";
 import btpTerrain from "@/assets/activities/btp-terrain.jpg";

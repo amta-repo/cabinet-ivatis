@@ -99,6 +99,12 @@ const services = [
 
 const projects = [
   {
+    image: auditOryx2,
+    title: "Audit Environnemental et Social — ORYX GAS",
+    category: "Audit",
+    location: "Terminal de Cotonou",
+  },
+  {
     image: auditGolden,
     title: "Audit Environnemental — Golden Tulip",
     category: "Audit",
@@ -109,12 +115,6 @@ const projects = [
     title: "Formation Instruments de Sauvegarde",
     category: "Formation",
     location: "Abomey-Calavi",
-  },
-  {
-    image: environnement1,
-    title: "Étude d'Impact Environnemental",
-    category: "Environnement",
-    location: "Bénin",
   },
 ];
 

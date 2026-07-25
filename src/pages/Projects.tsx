@@ -35,6 +35,13 @@ import btpTerrain from "@/assets/activities/btp-terrain.jpg";
 import energieStation from "@/assets/activities/energie-station.jpg";
 import fieldConsultation from "@/assets/activities/field-consultation.jpg";
 import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
+import vivalait1 from "@/assets/activities/vivalait-1.jpg.asset.json";
+import vivalait2 from "@/assets/activities/vivalait-2.jpg.asset.json";
+import vivalait3 from "@/assets/activities/vivalait-3.jpg.asset.json";
+import cimentBenin1 from "@/assets/activities/ciment-benin-1.jpg.asset.json";
+import cimentBenin2 from "@/assets/activities/ciment-benin-2.jpg.asset.json";
+import cimentBenin3 from "@/assets/activities/ciment-benin-3.jpg.asset.json";
+import cimentBenin4 from "@/assets/activities/ciment-benin-4.jpg.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -53,6 +60,13 @@ const projects = [
   // { image: auditGolden2, title: "Audit de Conformité — Golden Tulip", category: "Environnement", location: "Cotonou", description: "Réunion de restitution et recommandations de conformité environnementale et sociale." },
   { image: auditBetra, title: "Audit Environnemental — Société BETRA", category: "Environnement", location: "Bénin", description: "Audit environnemental de la Société BETRA SARL, évaluation des installations industrielles." },
   { image: auditBetra2, title: "Consultation — Société BETRA", category: "Environnement", location: "Bénin", description: "Réunion de consultation avec la direction de BETRA dans le cadre de l'audit environnemental." },
+  { image: cimentBenin2.url, title: "Audit Environnemental et Social — Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Audit environnemental et social des installations industrielles de la Société des Ciments du Bénin : inspection des silos et unités de production." },
+  { image: cimentBenin1.url, title: "Audit HSE — Société des Ciments du Bénin (Magasin Technique)", category: "Environnement", location: "Bénin", description: "Inspection du magasin technique et des équipements électromécaniques dans le cadre de l'audit environnemental et social de la Société des Ciments du Bénin." },
+  { image: cimentBenin3.url, title: "Prélèvements & Analyses — Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Prélèvement d'échantillons d'eau et mesures in situ pour l'audit environnemental de la Société des Ciments du Bénin." },
+  { image: cimentBenin4.url, title: "Consultation Interne — Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Réunion de travail avec les responsables HSE et opérationnels dans le cadre de l'audit environnemental et social." },
+  { image: vivalait3.url, title: "Audit Environnemental et Social — VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Audit environnemental et social des installations VIVALAIT au Togo : visite de site et inspection périmétrale." },
+  { image: vivalait2.url, title: "Audit Industriel — VIVALAIT (Unité de Traitement d'Eau)", category: "Environnement", location: "Togo", description: "Inspection de l'unité de distillation multi-effet et des procédés de traitement de l'eau chez VIVALAIT." },
+  { image: vivalait1.url, title: "Consultation — VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Réunion de restitution et échanges avec la direction VIVALAIT et ENGRAIS dans le cadre de l'audit environnemental et social au Togo." },
   { image: auditEnvironnemental, title: "Audit de la Société des Brasseries du Bénin (SOBEBRA)", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de la Société des Brasseries du Bénin (SOBEBRA)." },
   { image: reunion1, title: "Consultation Institutionnelle — PMPP", category: "Environnement", location: "Bénin", description: "Consultation des parties prenantes institutionnelles dans le cadre du Plan de Mobilisation des Parties Prenantes." },
   { image: consultationCommunautaire, title: "Consultation Communautaire — CPRP", category: "Environnement", location: "Allada", description: "Consultation publique avec les communautés locales dans le cadre de la réinstallation des populations." },

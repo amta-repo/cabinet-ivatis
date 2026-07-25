@@ -15,6 +15,7 @@ import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
 import auditGolden from "@/assets/activities/audit-golden.jpg";
 import formationSauvegarde from "@/assets/activities/formation-sauvegarde.jpg";
 import environnement1 from "@/assets/activities/environnement-1.jpg";
+import auditOryx2 from "@/assets/activities/audit-oryx-2.jpg";
 import reunionGolden from "@/assets/activities/reunion-golden.jpg";
 import topoTerrain from "@/assets/activities/topo-terrain.jpg";
 import btpTerrain from "@/assets/activities/btp-terrain.jpg";
@@ -98,6 +99,12 @@ const services = [
 
 const projects = [
   {
+    image: auditOryx2,
+    title: "Audit Environnemental et Social — ORYX GAS",
+    category: "Audit",
+    location: "Terminal de Cotonou",
+  },
+  {
     image: auditGolden,
     title: "Audit Environnemental — Golden Tulip",
     category: "Audit",
@@ -108,12 +115,6 @@ const projects = [
     title: "Formation Instruments de Sauvegarde",
     category: "Formation",
     location: "Abomey-Calavi",
-  },
-  {
-    image: environnement1,
-    title: "Étude d'Impact Environnemental",
-    category: "Environnement",
-    location: "Bénin",
   },
 ];
 

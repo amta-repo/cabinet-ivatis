@@ -14,6 +14,7 @@ import { DonutStats } from "@/components/DonutStats";
 import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
 import auditGolden from "@/assets/activities/audit-golden.jpg";
 import formationSauvegarde from "@/assets/activities/formation-sauvegarde.jpg";
+import formationAuditeurs2 from "@/assets/activities/formation-auditeurs-2.jpg.asset.json";
 import environnement1 from "@/assets/activities/environnement-1.jpg";
 import auditOryx2 from "@/assets/activities/audit-oryx-2.jpg";
 import reunionGolden from "@/assets/activities/reunion-golden.jpg";

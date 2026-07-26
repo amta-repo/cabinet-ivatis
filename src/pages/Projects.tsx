@@ -42,6 +42,10 @@ import cimentBenin1 from "@/assets/activities/ciment-benin-1.jpg.asset.json";
 import cimentBenin2 from "@/assets/activities/ciment-benin-2.jpg.asset.json";
 import cimentBenin3 from "@/assets/activities/ciment-benin-3.jpg.asset.json";
 import cimentBenin4 from "@/assets/activities/ciment-benin-4.jpg.asset.json";
+import puma1 from "@/assets/activities/puma-1.jpg.asset.json";
+import puma2 from "@/assets/activities/puma-2.jpg.asset.json";
+import puma3 from "@/assets/activities/puma-3.jpg.asset.json";
+import pharmaquick1 from "@/assets/activities/pharmaquick-1.jpg.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },

@@ -42,6 +42,10 @@ import cimentBenin1 from "@/assets/activities/ciment-benin-1.jpg.asset.json";
 import cimentBenin2 from "@/assets/activities/ciment-benin-2.jpg.asset.json";
 import cimentBenin3 from "@/assets/activities/ciment-benin-3.jpg.asset.json";
 import cimentBenin4 from "@/assets/activities/ciment-benin-4.jpg.asset.json";
+import puma1 from "@/assets/activities/puma-1.jpg.asset.json";
+import puma2 from "@/assets/activities/puma-2.jpg.asset.json";
+import puma3 from "@/assets/activities/puma-3.jpg.asset.json";
+import pharmaquick1 from "@/assets/activities/pharmaquick-1.jpg.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -67,6 +71,10 @@ const projects = [
   { image: vivalait3.url, title: "Audit Environnemental et Social — VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Audit environnemental et social des installations VIVALAIT au Togo : visite de site et inspection périmétrale." },
   { image: vivalait2.url, title: "Audit Industriel — VIVALAIT (Unité de Traitement d'Eau)", category: "Environnement", location: "Togo", description: "Inspection de l'unité de distillation multi-effet et des procédés de traitement de l'eau chez VIVALAIT." },
   { image: vivalait1.url, title: "Consultation — VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Réunion de restitution et échanges avec la direction VIVALAIT et ENGRAIS dans le cadre de l'audit environnemental et social au Togo." },
+  { image: puma1.url, title: "Audit Environnemental et Social — PUMA Energy (Aire de Stockage)", category: "Environnement", location: "Cotonou", description: "Audit environnemental et social des aires de stockage de bouteilles de gaz PUMA Energy : inspection des cuves, conformité HSE et gestion du parc bouteilles." },
+  { image: puma3.url, title: "Audit HSE — PUMA Energy (Système Incendie)", category: "Environnement", location: "Cotonou", description: "Test et inspection du système de lutte contre l'incendie et des équipements de sécurité sur le site PUMA Energy." },
+  { image: puma2.url, title: "Consultation Interne — PUMA Energy", category: "Environnement", location: "Cotonou", description: "Réunion de travail avec les responsables HSE et opérationnels de PUMA Energy dans le cadre de l'audit environnemental et social." },
+  { image: pharmaquick1.url, title: "Audit Environnemental et Social — PHARMAQUICK", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de l'unité de production pharmaceutique PHARMAQUICK : inspection des équipements de conditionnement et conformité HSE." },
   { image: auditEnvironnemental, title: "Audit de la Société des Brasseries du Bénin (SOBEBRA)", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de la Société des Brasseries du Bénin (SOBEBRA)." },
   { image: reunion1, title: "Consultation Institutionnelle — PMPP", category: "Environnement", location: "Bénin", description: "Consultation des parties prenantes institutionnelles dans le cadre du Plan de Mobilisation des Parties Prenantes." },
   { image: consultationCommunautaire, title: "Consultation Communautaire — CPRP", category: "Environnement", location: "Allada", description: "Consultation publique avec les communautés locales dans le cadre de la réinstallation des populations." },

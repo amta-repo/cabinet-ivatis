@@ -112,10 +112,10 @@ const projects = [
     location: "Cotonou",
   },
   {
-    image: formationSauvegarde,
-    title: "Formation Instruments de Sauvegarde",
+    image: formationAuditeurs2.url,
+    title: "Formation des Auditeurs — Session Audit (Abidjan)",
     category: "Formation",
-    location: "Abomey-Calavi",
+    location: "Cocody, Abidjan",
   },
 ];
 

@@ -46,6 +46,13 @@ import puma1 from "@/assets/activities/puma-1.jpg.asset.json";
 import puma2 from "@/assets/activities/puma-2.jpg.asset.json";
 import puma3 from "@/assets/activities/puma-3.jpg.asset.json";
 import pharmaquick1 from "@/assets/activities/pharmaquick-1.jpg.asset.json";
+import pharmaquick2 from "@/assets/activities/pharmaquick-2.jpg.asset.json";
+import pharmaquick3 from "@/assets/activities/pharmaquick-3.jpg.asset.json";
+import pharmaquick4 from "@/assets/activities/pharmaquick-4.jpg.asset.json";
+import pharmaquick5 from "@/assets/activities/pharmaquick-5.jpg.asset.json";
+import formationAuditeurs1 from "@/assets/activities/formation-auditeurs-1.jpg.asset.json";
+import formationAuditeurs2 from "@/assets/activities/formation-auditeurs-2.jpg.asset.json";
+import formationAuditeurs3 from "@/assets/activities/formation-auditeurs-3.jpg.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -57,6 +64,10 @@ const fadeUp = {
 };
 
 const projects = [
+  // 2026 — Formation Auditeurs (Abidjan, Côte d'Ivoire)
+  { image: formationAuditeurs2.url, title: "Formation des Auditeurs — Session Audit (Abidjan)", category: "Formation", location: "Cocody, Abidjan", description: "Session de formation professionnelle des auditeurs à Abidjan : renforcement des capacités techniques en audit environnemental et social." },
+  { image: formationAuditeurs1.url, title: "Formation Continue — Cabinet IVATIS (Abidjan)", category: "Formation", location: "Cocody, Abidjan", description: "Séance interactive de formation continue des auditeurs du Cabinet IVATIS en Côte d'Ivoire." },
+  { image: formationAuditeurs3.url, title: "Atelier de Formation Audit — EasyManagement", category: "Formation", location: "Cocody, Abidjan", description: "Atelier pratique de formation en audit avec démonstration et étude de cas terrain." },
   { image: auditOryx2, title: "Audit Environnemental et Social — ORYX GAS", category: "Environnement", location: "Terminal de Cotonou", description: "Audit environnemental et social des installations ORYX GAS au Terminal de Cotonou : inspection des cuves, tuyauteries et dispositifs de sécurité." },
   { image: auditOryx1, title: "Audit HSE — ORYX GAS (Salle Technique)", category: "Environnement", location: "Cotonou", description: "Inspection des équipements de ventilation et systèmes techniques dans le cadre de l'audit environnemental et social ORYX GAS." },
   { image: auditOryx3, title: "Audit Sécurité — Terminal ORYX Cotonou", category: "Environnement", location: "Cotonou", description: "Évaluation des règles générales de sécurité et conformité HSE au Terminal ORYX GAS de Cotonou." },
@@ -75,6 +86,10 @@ const projects = [
   { image: puma3.url, title: "Audit HSE — PUMA Energy (Système Incendie)", category: "Environnement", location: "Cotonou", description: "Test et inspection du système de lutte contre l'incendie et des équipements de sécurité sur le site PUMA Energy." },
   { image: puma2.url, title: "Consultation Interne — PUMA Energy", category: "Environnement", location: "Cotonou", description: "Réunion de travail avec les responsables HSE et opérationnels de PUMA Energy dans le cadre de l'audit environnemental et social." },
   { image: pharmaquick1.url, title: "Audit Environnemental et Social — PHARMAQUICK", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de l'unité de production pharmaceutique PHARMAQUICK : inspection des équipements de conditionnement et conformité HSE." },
+  { image: pharmaquick3.url, title: "Audit HSE — PHARMAQUICK (Ligne de Conditionnement)", category: "Environnement", location: "Cotonou", description: "Inspection de la ligne de conditionnement automatisée et évaluation des équipements de protection individuelle chez PHARMAQUICK." },
+  { image: pharmaquick4.url, title: "Audit — PHARMAQUICK (Zone de Blistering)", category: "Environnement", location: "Cotonou", description: "Inspection de la zone de blistering et de conditionnement secondaire des médicaments dans le cadre de l'audit environnemental et social PHARMAQUICK." },
+  { image: pharmaquick5.url, title: "Audit HSE — PHARMAQUICK (Zone Poussiéreuse)", category: "Environnement", location: "Cotonou", description: "Évaluation des risques d'exposition aux poussières et de la ventilation industrielle dans la zone de granulation PHARMAQUICK." },
+  { image: pharmaquick2.url, title: "Audit Site — PHARMAQUICK (Entrée Usine)", category: "Environnement", location: "Cotonou", description: "Visite d'inspection à l'entrée de l'usine pharmaceutique PHARMAQUICK dans le cadre de l'audit environnemental et social." },
   { image: auditEnvironnemental, title: "Audit de la Société des Brasseries du Bénin (SOBEBRA)", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de la Société des Brasseries du Bénin (SOBEBRA)." },
   { image: reunion1, title: "Consultation Institutionnelle — PMPP", category: "Environnement", location: "Bénin", description: "Consultation des parties prenantes institutionnelles dans le cadre du Plan de Mobilisation des Parties Prenantes." },
   { image: consultationCommunautaire, title: "Consultation Communautaire — CPRP", category: "Environnement", location: "Allada", description: "Consultation publique avec les communautés locales dans le cadre de la réinstallation des populations." },

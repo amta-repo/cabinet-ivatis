@@ -46,6 +46,13 @@ import puma1 from "@/assets/activities/puma-1.jpg.asset.json";
 import puma2 from "@/assets/activities/puma-2.jpg.asset.json";
 import puma3 from "@/assets/activities/puma-3.jpg.asset.json";
 import pharmaquick1 from "@/assets/activities/pharmaquick-1.jpg.asset.json";
+import pharmaquick2 from "@/assets/activities/pharmaquick-2.jpg.asset.json";
+import pharmaquick3 from "@/assets/activities/pharmaquick-3.jpg.asset.json";
+import pharmaquick4 from "@/assets/activities/pharmaquick-4.jpg.asset.json";
+import pharmaquick5 from "@/assets/activities/pharmaquick-5.jpg.asset.json";
+import formationAuditeurs1 from "@/assets/activities/formation-auditeurs-1.jpg.asset.json";
+import formationAuditeurs2 from "@/assets/activities/formation-auditeurs-2.jpg.asset.json";
+import formationAuditeurs3 from "@/assets/activities/formation-auditeurs-3.jpg.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },

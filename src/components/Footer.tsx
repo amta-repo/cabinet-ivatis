@@ -43,7 +43,7 @@ export function Footer() {
               formation professionnelle, topographie et BTP au Bénin et en Afrique de l'Ouest.
             </p>
             <p className="text-white/40 text-xs">
-              RC RB/ABC/22B5468 — IFU: N° 3202292508230
+              RC RB/ABC/22B5468 - IFU: N° 3202292508230
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a

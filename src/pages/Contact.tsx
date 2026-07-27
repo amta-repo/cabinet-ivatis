@@ -43,7 +43,7 @@ const Contact = () => {
     // Build a WhatsApp message that clearly indicates it was sent from the website
     const waNumber = "22997925671";
     const lines = [
-      "*Nouveau message — envoyé depuis le site web cabinetivatis.com*",
+      "*Nouveau message - envoyé depuis le site web cabinetivatis.com*",
       "",
       `*Sujet :* ${formData.subject}`,
       `*Nom :* ${formData.name}`,

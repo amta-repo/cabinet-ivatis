@@ -31,7 +31,7 @@ import auditMain from "@/assets/services/audit-main.jpg";
 import suiviMain from "@/assets/services/suivi-main.jpg";
 
 const heroImages = [
-  { src: heroBackground, alt: "CABINET IVATIS — équipe sur le terrain au Bénin" },
+  { src: heroBackground, alt: "CABINET IVATIS - équipe sur le terrain au Bénin" },
   { src: heroTrans, alt: "Industrie durable et énergie renouvelable" },
   { src: heroTrans1, alt: "Conservation des écosystèmes en Afrique de l'Ouest" },
   { src: heroTrans2, alt: "Audit environnemental d'installations industrielles" },

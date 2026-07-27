@@ -11,7 +11,7 @@ interface DonutStatsProps {
   stats: DonutStat[];
 }
 
-// Vivid gradient palette — one per donut. Each entry: [start, end] HSL values.
+// Vivid gradient palette - one per donut. Each entry: [start, end] HSL values.
 const PALETTES: { from: string; to: string; text: string }[] = [
   { from: "hsl(45, 95%, 55%)", to: "hsl(28, 95%, 50%)", text: "hsl(32, 95%, 45%)" },   // yellow → orange
   { from: "hsl(15, 90%, 55%)", to: "hsl(0, 80%, 50%)", text: "hsl(5, 80%, 48%)" },     // orange → red

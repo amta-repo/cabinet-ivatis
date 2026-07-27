@@ -14,7 +14,7 @@ import { DonutStats } from "@/components/DonutStats";
 import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
 import auditGolden from "@/assets/activities/audit-golden.jpg";
 import formationSauvegarde from "@/assets/activities/formation-sauvegarde.jpg";
-import formationAuditeurs2 from "@/assets/activities/formation-auditeurs-2.jpg.asset.json";
+import formationSecurisme from "@/assets/activities/formation-securisme.jpg";
 import environnement1 from "@/assets/activities/environnement-1.jpg";
 import auditOryx2 from "@/assets/activities/audit-oryx-2.jpg";
 import reunionGolden from "@/assets/activities/reunion-golden.jpg";
@@ -101,19 +101,19 @@ const services = [
 const projects = [
   {
     image: auditOryx2,
-    title: "Audit Environnemental et Social — ORYX GAS",
+    title: "Audit Environnemental et Social - ORYX GAS",
     category: "Audit",
     location: "Terminal de Cotonou",
   },
   {
     image: auditGolden,
-    title: "Audit Environnemental — Golden Tulip",
+    title: "Audit Environnemental - Golden Tulip",
     category: "Audit",
     location: "Cotonou",
   },
   {
-    image: formationAuditeurs2.url,
-    title: "Formation des Auditeurs — Session Audit (Abidjan)",
+    image: formationSecurisme,
+    title: "Formation des Auditeurs - Session Audit (Abidjan)",
     category: "Formation",
     location: "Cocody, Abidjan",
   },
@@ -139,7 +139,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <SeoHelmet
-        title="CABINET IVATIS | Bureau d'Études Environnementales N°1 au Bénin — EIES, PGES, Audit, TOPO & BTP"
+        title="CABINET IVATIS | Bureau d'Études Environnementales N°1 au Bénin - EIES, PGES, Audit, TOPO & BTP"
         description="CABINET IVATIS, leader en ingénierie environnementale et sociale au Bénin et en Afrique de l'Ouest depuis 2009. EIES, PGES, CGES, audits environnementaux, topographie GPS, BTP et formation HSE. +200 projets réalisés à Abomey-Calavi."
         canonical="/"
         keywords="cabinet IVATIS, EIES Bénin, étude impact environnemental, PGES, audit environnemental, topographie GPS Bénin, BTP Abomey-Calavi, formation HSE Bénin, bureau études environnementales Bénin Afrique de l'Ouest"
@@ -181,7 +181,7 @@ const Index = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-white/90 text-base sm:text-lg md:text-xl mb-8 leading-relaxed drop-shadow"
             >
-              EIES, audits, topographie GPS, formation HSE et BTP — la conformité et la durabilité réunies.
+              EIES, audits, topographie GPS, formation HSE et BTP - la conformité et la durabilité réunies.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -207,14 +207,14 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Stats — Donut design */}
+      {/* Stats - Donut design */}
       <section className="py-16 md:py-20 bg-background/85 backdrop-blur-sm">
         <div className="container mx-auto px-4">
           <DonutStats stats={stats} />
         </div>
       </section>
 
-      {/* Why IVATIS — moved BEFORE services */}
+      {/* Why IVATIS - moved BEFORE services */}
       <section className="py-20 md:py-28 bg-secondary">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-16 items-center">

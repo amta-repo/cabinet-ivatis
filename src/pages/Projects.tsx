@@ -35,22 +35,10 @@ import btpTerrain from "@/assets/activities/btp-terrain.jpg";
 import energieStation from "@/assets/activities/energie-station.jpg";
 import fieldConsultation from "@/assets/activities/field-consultation.jpg";
 import consultationMairie from "@/assets/activities/consultation-mairie.jpg";
-import vivalait1 from "@/assets/activities/vivalait-1.jpg.asset.json";
-import vivalait2 from "@/assets/activities/vivalait-2.jpg.asset.json";
-import vivalait3 from "@/assets/activities/vivalait-3.jpg.asset.json";
-import cimentBenin1 from "@/assets/activities/ciment-benin-1.jpg.asset.json";
-import cimentBenin2 from "@/assets/activities/ciment-benin-2.jpg.asset.json";
-import cimentBenin3 from "@/assets/activities/ciment-benin-3.jpg.asset.json";
-import cimentBenin4 from "@/assets/activities/ciment-benin-4.jpg.asset.json";
-import puma1 from "@/assets/activities/puma-1.jpg.asset.json";
-import puma2 from "@/assets/activities/puma-2.jpg.asset.json";
-import puma3 from "@/assets/activities/puma-3.jpg.asset.json";
-import pharmaquick1 from "@/assets/activities/pharmaquick-1.jpg.asset.json";
-import pharmaquick2 from "@/assets/activities/pharmaquick-2.jpg.asset.json";
-import pharmaquick3 from "@/assets/activities/pharmaquick-3.jpg.asset.json";
-import pharmaquick4 from "@/assets/activities/pharmaquick-4.jpg.asset.json";
-import pharmaquick5 from "@/assets/activities/pharmaquick-5.jpg.asset.json";
-import pharmaquickEntree from "@/assets/activities/pharmaquick-entree.jpg.asset.json";
+import audit1 from "@/assets/activities/audit-1.jpg";
+import audit2 from "@/assets/activities/audit-2.jpg";
+import audit3 from "@/assets/activities/audit-3.jpg";
+import audit4 from "@/assets/activities/audit-4.jpg";
 import formationAuditeurs1 from "@/assets/activities/formation-sauvegarde.jpg";
 import formationAuditeurs2 from "@/assets/activities/formation-securisme.jpg";
 import formationAuditeurs3 from "@/assets/activities/formation-seminaire.jpg";
@@ -76,22 +64,22 @@ const projects = [
   // { image: auditGolden2, title: "Audit de Conformité - Golden Tulip", category: "Environnement", location: "Cotonou", description: "Réunion de restitution et recommandations de conformité environnementale et sociale." },
   { image: auditBetra, title: "Audit Environnemental - Société BETRA", category: "Environnement", location: "Bénin", description: "Audit environnemental de la Société BETRA SARL, évaluation des installations industrielles." },
   { image: auditBetra2, title: "Consultation - Société BETRA", category: "Environnement", location: "Bénin", description: "Réunion de consultation avec la direction de BETRA dans le cadre de l'audit environnemental." },
-  { image: cimentBenin2.url, title: "Audit Environnemental et Social - Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Audit environnemental et social des installations industrielles de la Société des Ciments du Bénin : inspection des silos et unités de production." },
-  { image: cimentBenin1.url, title: "Audit HSE - Société des Ciments du Bénin (Magasin Technique)", category: "Environnement", location: "Bénin", description: "Inspection du magasin technique et des équipements électromécaniques dans le cadre de l'audit environnemental et social de la Société des Ciments du Bénin." },
-  { image: cimentBenin3.url, title: "Prélèvements & Analyses - Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Prélèvement d'échantillons d'eau et mesures in situ pour l'audit environnemental de la Société des Ciments du Bénin." },
-  { image: cimentBenin4.url, title: "Consultation Interne - Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Réunion de travail avec les responsables HSE et opérationnels dans le cadre de l'audit environnemental et social." },
-  { image: vivalait3.url, title: "Audit Environnemental et Social - VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Audit environnemental et social des installations VIVALAIT au Togo : visite de site et inspection périmétrale." },
-  { image: vivalait2.url, title: "Audit Industriel - VIVALAIT (Unité de Traitement d'Eau)", category: "Environnement", location: "Togo", description: "Inspection de l'unité de distillation multi-effet et des procédés de traitement de l'eau chez VIVALAIT." },
-  { image: vivalait1.url, title: "Consultation - VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Réunion de restitution et échanges avec la direction VIVALAIT et ENGRAIS dans le cadre de l'audit environnemental et social au Togo." },
-  { image: puma1.url, title: "Audit Environnemental et Social - PUMA Energy (Aire de Stockage)", category: "Environnement", location: "Cotonou", description: "Audit environnemental et social des aires de stockage de bouteilles de gaz PUMA Energy : inspection des cuves, conformité HSE et gestion du parc bouteilles." },
-  { image: puma3.url, title: "Audit HSE - PUMA Energy (Système Incendie)", category: "Environnement", location: "Cotonou", description: "Test et inspection du système de lutte contre l'incendie et des équipements de sécurité sur le site PUMA Energy." },
-  { image: puma2.url, title: "Consultation Interne - PUMA Energy", category: "Environnement", location: "Cotonou", description: "Réunion de travail avec les responsables HSE et opérationnels de PUMA Energy dans le cadre de l'audit environnemental et social." },
-  { image: pharmaquick1.url, title: "Audit Environnemental et Social - PHARMAQUICK", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de l'unité de production pharmaceutique PHARMAQUICK : inspection des équipements de conditionnement et conformité HSE." },
-  { image: pharmaquickEntree.url, title: "Audit - PHARMAQUICK (Zone Industrielle, Entrée Usine)", category: "Environnement", location: "Cotonou", description: "Panneau de signalisation à l'entrée de l'usine de médicaments PHARMAQUICK - autorisation ministérielle et consignes de sécurité en zone industrielle, dans le cadre de l'audit environnemental et social." },
-  { image: pharmaquick3.url, title: "Audit HSE - PHARMAQUICK (Ligne de Conditionnement)", category: "Environnement", location: "Cotonou", description: "Inspection de la ligne de conditionnement automatisée et évaluation des équipements de protection individuelle chez PHARMAQUICK." },
-  { image: pharmaquick4.url, title: "Audit - PHARMAQUICK (Zone de Blistering)", category: "Environnement", location: "Cotonou", description: "Inspection de la zone de blistering et de conditionnement secondaire des médicaments dans le cadre de l'audit environnemental et social PHARMAQUICK." },
-  { image: pharmaquick5.url, title: "Audit HSE - PHARMAQUICK (Zone Poussiéreuse)", category: "Environnement", location: "Cotonou", description: "Évaluation des risques d'exposition aux poussières et de la ventilation industrielle dans la zone de granulation PHARMAQUICK." },
-  { image: pharmaquick2.url, title: "Audit Site - PHARMAQUICK (Entrée Usine)", category: "Environnement", location: "Cotonou", description: "Visite d'inspection à l'entrée de l'usine pharmaceutique PHARMAQUICK dans le cadre de l'audit environnemental et social." },
+  { image: audit3, title: "Audit Environnemental et Social - Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Audit environnemental et social des installations industrielles de la Société des Ciments du Bénin : inspection des silos et unités de production." },
+  { image: audit4, title: "Audit HSE - Société des Ciments du Bénin (Magasin Technique)", category: "Environnement", location: "Bénin", description: "Inspection du magasin technique et des équipements électromécaniques dans le cadre de l'audit environnemental et social de la Société des Ciments du Bénin." },
+  { image: audit1, title: "Prélèvements & Analyses - Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Prélèvement d'échantillons d'eau et mesures in situ pour l'audit environnemental de la Société des Ciments du Bénin." },
+  { image: audit2, title: "Consultation Interne - Société des Ciments du Bénin", category: "Environnement", location: "Bénin", description: "Réunion de travail avec les responsables HSE et opérationnels dans le cadre de l'audit environnemental et social." },
+  { image: audit3, title: "Audit Environnemental et Social - VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Audit environnemental et social des installations VIVALAIT au Togo : visite de site et inspection périmétrale." },
+  { image: audit4, title: "Audit Industriel - VIVALAIT (Unité de Traitement d'Eau)", category: "Environnement", location: "Togo", description: "Inspection de l'unité de distillation multi-effet et des procédés de traitement de l'eau chez VIVALAIT." },
+  { image: audit1, title: "Consultation - VIVALAIT & ENGRAIS (Togo)", category: "Environnement", location: "Togo", description: "Réunion de restitution et échanges avec la direction VIVALAIT et ENGRAIS dans le cadre de l'audit environnemental et social au Togo." },
+  { image: audit2, title: "Audit Environnemental et Social - PUMA Energy (Aire de Stockage)", category: "Environnement", location: "Cotonou", description: "Audit environnemental et social des aires de stockage de bouteilles de gaz PUMA Energy : inspection des cuves, conformité HSE et gestion du parc bouteilles." },
+  { image: audit3, title: "Audit HSE - PUMA Energy (Système Incendie)", category: "Environnement", location: "Cotonou", description: "Test et inspection du système de lutte contre l'incendie et des équipements de sécurité sur le site PUMA Energy." },
+  { image: audit4, title: "Consultation Interne - PUMA Energy", category: "Environnement", location: "Cotonou", description: "Réunion de travail avec les responsables HSE et opérationnels de PUMA Energy dans le cadre de l'audit environnemental et social." },
+  { image: audit1, title: "Audit Environnemental et Social - PHARMAQUICK", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de l'unité de production pharmaceutique PHARMAQUICK : inspection des équipements de conditionnement et conformité HSE." },
+  { image: audit2, title: "Audit - PHARMAQUICK (Zone Industrielle, Entrée Usine)", category: "Environnement", location: "Cotonou", description: "Panneau de signalisation à l'entrée de l'usine de médicaments PHARMAQUICK - autorisation ministérielle et consignes de sécurité en zone industrielle, dans le cadre de l'audit environnemental et social." },
+  { image: audit3, title: "Audit HSE - PHARMAQUICK (Ligne de Conditionnement)", category: "Environnement", location: "Cotonou", description: "Inspection de la ligne de conditionnement automatisée et évaluation des équipements de protection individuelle chez PHARMAQUICK." },
+  { image: audit4, title: "Audit - PHARMAQUICK (Zone de Blistering)", category: "Environnement", location: "Cotonou", description: "Inspection de la zone de blistering et de conditionnement secondaire des médicaments dans le cadre de l'audit environnemental et social PHARMAQUICK." },
+  { image: audit1, title: "Audit HSE - PHARMAQUICK (Zone Poussiéreuse)", category: "Environnement", location: "Cotonou", description: "Évaluation des risques d'exposition aux poussières et de la ventilation industrielle dans la zone de granulation PHARMAQUICK." },
+  { image: audit2, title: "Audit Site - PHARMAQUICK (Entrée Usine)", category: "Environnement", location: "Cotonou", description: "Visite d'inspection à l'entrée de l'usine pharmaceutique PHARMAQUICK dans le cadre de l'audit environnemental et social." },
   { image: auditEnvironnemental, title: "Audit de la Société des Brasseries du Bénin (SOBEBRA)", category: "Environnement", location: "Bénin", description: "Audit environnemental et social de la Société des Brasseries du Bénin (SOBEBRA)." },
   { image: reunion1, title: "Consultation Institutionnelle - PMPP", category: "Environnement", location: "Bénin", description: "Consultation des parties prenantes institutionnelles dans le cadre du Plan de Mobilisation des Parties Prenantes." },
   { image: consultationCommunautaire, title: "Consultation Communautaire - CPRP", category: "Environnement", location: "Allada", description: "Consultation publique avec les communautés locales dans le cadre de la réinstallation des populations." },

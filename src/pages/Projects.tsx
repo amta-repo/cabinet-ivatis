@@ -51,9 +51,9 @@ import pharmaquick3 from "@/assets/activities/pharmaquick-3.jpg.asset.json";
 import pharmaquick4 from "@/assets/activities/pharmaquick-4.jpg.asset.json";
 import pharmaquick5 from "@/assets/activities/pharmaquick-5.jpg.asset.json";
 import pharmaquickEntree from "@/assets/activities/pharmaquick-entree.jpg.asset.json";
-import formationAuditeurs1 from "@/assets/activities/formation-auditeurs-1.jpg.asset.json";
-import formationAuditeurs2 from "@/assets/activities/formation-auditeurs-2.jpg.asset.json";
-import formationAuditeurs3 from "@/assets/activities/formation-auditeurs-3.jpg.asset.json";
+import formationAuditeurs1 from "@/assets/activities/formation-sauvegarde.jpg";
+import formationAuditeurs2 from "@/assets/activities/formation-securisme.jpg";
+import formationAuditeurs3 from "@/assets/activities/formation-seminaire.jpg";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -66,9 +66,9 @@ const fadeUp = {
 
 const projects = [
   // 2026 - Formation Auditeurs (Abidjan, Côte d'Ivoire)
-  { image: formationAuditeurs2.url, title: "Formation des Auditeurs - Session Audit (Abidjan)", category: "Formation", location: "Cocody, Abidjan", description: "Session de formation professionnelle des auditeurs à Abidjan : renforcement des capacités techniques en audit environnemental et social." },
-  { image: formationAuditeurs1.url, title: "Formation Continue - Cabinet IVATIS (Abidjan)", category: "Formation", location: "Cocody, Abidjan", description: "Séance interactive de formation continue des auditeurs du Cabinet IVATIS en Côte d'Ivoire." },
-  { image: formationAuditeurs3.url, title: "Atelier de Formation Audit - EasyManagement", category: "Formation", location: "Cocody, Abidjan", description: "Atelier pratique de formation en audit avec démonstration et étude de cas terrain." },
+  { image: formationAuditeurs2, title: "Formation des Auditeurs - Session Audit (Abidjan)", category: "Formation", location: "Cocody, Abidjan", description: "Session de formation professionnelle des auditeurs à Abidjan : renforcement des capacités techniques en audit environnemental et social." },
+  { image: formationAuditeurs1, title: "Formation Continue - Cabinet IVATIS (Abidjan)", category: "Formation", location: "Cocody, Abidjan", description: "Séance interactive de formation continue des auditeurs du Cabinet IVATIS en Côte d'Ivoire." },
+  { image: formationAuditeurs3, title: "Atelier de Formation Audit - EasyManagement", category: "Formation", location: "Cocody, Abidjan", description: "Atelier pratique de formation en audit avec démonstration et étude de cas terrain." },
   { image: auditOryx2, title: "Audit Environnemental et Social - ORYX GAS", category: "Environnement", location: "Terminal de Cotonou", description: "Audit environnemental et social des installations ORYX GAS au Terminal de Cotonou : inspection des cuves, tuyauteries et dispositifs de sécurité." },
   { image: auditOryx1, title: "Audit HSE - ORYX GAS (Salle Technique)", category: "Environnement", location: "Cotonou", description: "Inspection des équipements de ventilation et systèmes techniques dans le cadre de l'audit environnemental et social ORYX GAS." },
   { image: auditOryx3, title: "Audit Sécurité - Terminal ORYX Cotonou", category: "Environnement", location: "Cotonou", description: "Évaluation des règles générales de sécurité et conformité HSE au Terminal ORYX GAS de Cotonou." },

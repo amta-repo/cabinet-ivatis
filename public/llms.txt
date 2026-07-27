@@ -1,4 +1,4 @@
-# llms.txt — CABINET IVATIS
+# llms.txt - CABINET IVATIS
 # https://cabinetivatis.com
 # Provides curated, machine-readable context for LLMs (ChatGPT, Gemini, Claude, Perplexity, etc.)
 
@@ -17,15 +17,15 @@
 - **Track record:** 200+ completed projects, 50+ professionals trained
 
 ## Core Services
-- Étude d'Impact Environnemental et Social (EIES) — World Bank & AfDB compliant
+- Étude d'Impact Environnemental et Social (EIES) - World Bank & AfDB compliant
 - Plan d'Action de Réinstallation et de Compensation (PARC / CPRP)
 - Plan de Gestion Environnementale et Sociale (PGES) and Cadre (CGES)
 - Audit environnemental et social (independent compliance audits)
 - Suivi environnemental et social de chantiers
 - Plan de Mobilisation des Parties Prenantes (PMPP) and consultations
-- Topographie — GPS RTK surveying, bornage, parcellaires, électrique BT/MT/HT
-- Génie civil et BTP — design, build supervision, infrastructure
-- Formation HSE — sauvegarde, sécurité incendie, secourisme, ISO 9001/14001/45001
+- Topographie - GPS RTK surveying, bornage, parcellaires, électrique BT/MT/HT
+- Génie civil et BTP - design, build supervision, infrastructure
+- Formation HSE - sauvegarde, sécurité incendie, secourisme, ISO 9001/14001/45001
 
 ## Sectors
 Energy · Environment · Transport · Buildings & roads · Local development · Vocational training
@@ -41,7 +41,7 @@ World Bank Environmental & Social Framework · African Development Bank (AfDB) s
 - [À Propos](https://cabinetivatis.com/about): History, team, values since 2009.
 - [Services](https://cabinetivatis.com/services): Detailed catalog of EIES, PGES, audits, topography, BTP, HSE training.
 - [Nos Réalisations](https://cabinetivatis.com/projects): 200+ completed projects portfolio.
-- [Galerie](https://cabinetivatis.com/gallery): Field photos — consultations, audits, surveys, training.
+- [Galerie](https://cabinetivatis.com/gallery): Field photos - consultations, audits, surveys, training.
 - [FAQ](https://cabinetivatis.com/faq): Answers on EIES, PGES, audits, topography, training in Benin.
 - [Contact](https://cabinetivatis.com/contact): Contact form, address, phone, email.
 

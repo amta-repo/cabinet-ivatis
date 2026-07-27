@@ -43,7 +43,7 @@ const Contact = () => {
     // Build a WhatsApp message that clearly indicates it was sent from the website
     const waNumber = "22997925671";
     const lines = [
-      "*Nouveau message — envoyé depuis le site web cabinetivatis.com*",
+      "*Nouveau message - envoyé depuis le site web cabinetivatis.com*",
       "",
       `*Sujet :* ${formData.subject}`,
       `*Nom :* ${formData.name}`,
@@ -63,7 +63,7 @@ const Contact = () => {
     toast({
       title: "Message prêt à être envoyé !",
       description:
-        "WhatsApp s'est ouvert avec votre message — appuyez sur Envoyer pour finaliser. Nous vous répondrons dans les plus brefs délais.",
+        "WhatsApp s'est ouvert avec votre message - appuyez sur Envoyer pour finaliser. Nous vous répondrons dans les plus brefs délais.",
     });
     setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
     setIsSubmitting(false);
@@ -78,7 +78,7 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-background">
       <SeoHelmet
-        title="Contactez CABINET IVATIS | Devis Gratuit EIES, Audit, Topographie — Abomey-Calavi, Bénin"
+        title="Contactez CABINET IVATIS | Devis Gratuit EIES, Audit, Topographie - Abomey-Calavi, Bénin"
         description="Contactez CABINET IVATIS pour vos projets d'ingénierie environnementale au Bénin et en Afrique de l'Ouest. Tél : +229 01 97 92 56 71. Email : ivatis.ivatis@gmail.com. Abomey-Calavi, Quartier Agori St Louis."
         canonical="/contact"
         keywords="contact CABINET IVATIS, devis EIES Bénin, bureau études Abomey-Calavi, téléphone IVATIS"
@@ -251,8 +251,8 @@ const Contact = () => {
             </div>
             <div className="mt-4 p-6 bg-card border border-border rounded-lg">
               <h3 className="font-heading font-bold text-lg text-card-foreground">CABINET IVATIS</h3>
-              <p className="text-muted-foreground text-sm">Quartier Agori St Louis, Rue Général HOUNDEGNON — Abomey-Calavi, Bénin — BP 1495</p>
-              <p className="text-muted-foreground text-sm mt-1">RC RB/ABC/22B5468 — IFU: N° 3202292508230</p>
+              <p className="text-muted-foreground text-sm">Quartier Agori St Louis, Rue Général HOUNDEGNON - Abomey-Calavi, Bénin - BP 1495</p>
+              <p className="text-muted-foreground text-sm mt-1">RC RB/ABC/22B5468 - IFU: N° 3202292508230</p>
               <a
                 href="https://www.google.com/maps/place/Cabinet+IVATIS/@6.4517195,2.3456515,17z/data=!3m1!4b1!4m6!3m5!1s0x1024a900569bdfdd:0xba518488bc18e6f9!8m2!3d6.4517142!4d2.3482264!16s%2Fg%2F11zkc7mf48"
                 target="_blank"

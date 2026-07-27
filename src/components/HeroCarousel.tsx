@@ -8,7 +8,7 @@ interface HeroCarouselProps {
 
 /**
  * Slow cross-dissolve background carousel.
- * Each image fades over ~3s and stays for ~7s - subtle, hard to notice.
+ * Each image fades over ~3s and stays for ~7s — subtle, hard to notice.
  */
 export function HeroCarousel({ images, intervalMs = 7000 }: HeroCarouselProps) {
   const [index, setIndex] = useState(0);

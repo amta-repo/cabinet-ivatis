@@ -35,7 +35,7 @@ const ServiceDetail = () => {
   return (
     <div className="min-h-screen bg-background">
       <SeoHelmet
-        title={`${service.title} | CABINET IVATIS - Bénin et Afrique de l'Ouest`}
+        title={`${service.title} | CABINET IVATIS — Bénin et Afrique de l'Ouest`}
         description={`${service.shortDescription} CABINET IVATIS, expert en ingénierie environnementale au Bénin et en Afrique de l'Ouest. Contactez-nous : +229 01 97 20 33 03.`}
         canonical={`/services/${slug}`}
         keywords={`${service.title}, CABINET IVATIS, ingénierie environnementale Bénin Afrique de l'Ouest`}

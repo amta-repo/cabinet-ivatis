@@ -38,24 +38,24 @@ const fadeUp = {
 
 const galleryImages = [
   { src: fieldConsultation, caption: "Consultation communautaire en milieu rural", category: "Terrain" },
-  { src: fieldConsultation2, caption: "Mobilisation des parties prenantes - Zone rurale", category: "Terrain" },
+  { src: fieldConsultation2, caption: "Mobilisation des parties prenantes — Zone rurale", category: "Terrain" },
   { src: consultationMairie, caption: "Réunion de suivi environnemental en mairie", category: "Terrain" },
-  { src: reunionGolden, caption: "Réunion de travail - Golden Tulip", category: "Terrain" },
+  { src: reunionGolden, caption: "Réunion de travail — Golden Tulip", category: "Terrain" },
   { src: btpTerrain, caption: "Inspection de chantier BTP", category: "Terrain" },
-  { src: topoTerrain, caption: "Levé topographique GPS - Route nationale", category: "Terrain" },
+  { src: topoTerrain, caption: "Levé topographique GPS — Route nationale", category: "Terrain" },
   { src: topoEquipement, caption: "Station GPS de précision en milieu rural", category: "Terrain" },
   { src: energieStation, caption: "Poste de transformation électrique", category: "Terrain" },
-  { src: auditBetra, caption: "Audit environnemental - Installations BETRA", category: "Terrain" },
+  { src: auditBetra, caption: "Audit environnemental — Installations BETRA", category: "Terrain" },
   { src: auditBetra2, caption: "Consultation avec la direction BETRA", category: "Terrain" },
-  { src: consultationCommunautaire, caption: "Consultation communautaire - Allada", category: "Terrain" },
-  { src: reunion1, caption: "Réunion institutionnelle - PMPP", category: "Terrain" },
+  { src: consultationCommunautaire, caption: "Consultation communautaire — Allada", category: "Terrain" },
+  { src: reunion1, caption: "Réunion institutionnelle — PMPP", category: "Terrain" },
   { src: formationSauvegarde, caption: "Formation sur les instruments de sauvegarde environnementale", category: "Formation" },
-  { src: formationSauvegarde4, caption: "Formation Instruments de Sauvegarde - 2ème Édition", category: "Formation" },
-  { src: formationSecurisme, caption: "Formation en sécurité incendie - CMCP", category: "Formation" },
-  { src: formationSecurisme2, caption: "Formation en secourisme - CMCP", category: "Formation" },
+  { src: formationSauvegarde4, caption: "Formation Instruments de Sauvegarde — 2ème Édition", category: "Formation" },
+  { src: formationSecurisme, caption: "Formation en sécurité incendie — CMCP", category: "Formation" },
+  { src: formationSecurisme2, caption: "Formation en secourisme — CMCP", category: "Formation" },
   { src: formationSecurisme3, caption: "Formation pratique sécurité incendie", category: "Formation" },
   { src: formationSecurisme4, caption: "Formation secourisme d'urgence", category: "Formation" },
-  { src: formationSecurisme5, caption: "Démonstration manipulation d'extincteurs - HSE", category: "Formation" },
+  { src: formationSecurisme5, caption: "Démonstration manipulation d'extincteurs — HSE", category: "Formation" },
 ];
 
 const Gallery = () => {
@@ -64,7 +64,7 @@ const Gallery = () => {
   return (
     <div className="min-h-screen bg-background">
       <SeoHelmet
-        title="Galerie Photos | CABINET IVATIS - Terrain, Audits, Formations au Bénin et en Afrique de l'Ouest"
+        title="Galerie Photos | CABINET IVATIS — Terrain, Audits, Formations au Bénin et en Afrique de l'Ouest"
         description="Galerie photos des activités terrain de CABINET IVATIS : consultations communautaires, audits environnementaux, levés topographiques, formations HSE au Bénin et en Afrique de l'Ouest."
         canonical="/gallery"
         keywords="galerie CABINET IVATIS, photos terrain environnement Bénin, audit photos, formation HSE photos"

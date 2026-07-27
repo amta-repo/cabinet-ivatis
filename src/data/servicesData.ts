@@ -417,9 +417,9 @@ export const servicesData: ServiceData[] = [
     ],
     images: [formationSauvegarde, formationSecurisme, formationSecurisme2],
     imageCaptions: [
-      "Formation sur les instruments de sauvegarde environnementale et sociale - IVATIS",
-      "Formation en sécurité incendie - CMCP",
-      "Formation en secourisme - CMCP",
+      "Formation sur les instruments de sauvegarde environnementale et sociale — IVATIS",
+      "Formation en sécurité incendie — CMCP",
+      "Formation en secourisme — CMCP",
     ],
   },
 ];

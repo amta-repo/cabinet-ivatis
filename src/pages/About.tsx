@@ -364,7 +364,7 @@ const About = () => {
                 <div className="h-48 overflow-hidden">
                   <img
                     src={exp.image}
-                    alt={`${exp.title} - CABINET IVATIS`}
+                    alt={`${exp.title} — CABINET IVATIS`}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

@@ -364,7 +364,7 @@ const About = () => {
                 <div className="h-48 overflow-hidden">
                   <img
                     src={exp.image}
-                    alt={`${exp.title} — CABINET IVATIS`}
+                    alt={`${exp.title} - CABINET IVATIS`}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
@@ -393,7 +393,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Stats — donut chart variant matching homepage */}
+      {/* Stats - donut chart variant matching homepage */}
       <section className="py-16 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <DonutStats stats={stats} />

@@ -13,6 +13,7 @@ import Contact from "./pages/Contact";
 import Gallery from "./pages/Gallery";
 import FAQ from "./pages/FAQ";
 import NotFound from "./pages/NotFound";
+import { NewsUpdate } from "./components/NewsUpdate";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
+        <NewsUpdate />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<About />} />

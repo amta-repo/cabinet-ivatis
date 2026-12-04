@@ -139,7 +139,7 @@ export function NewsUpdate() {
               Je me pré-inscris <ArrowRight className="w-4 h-4" />
             </Link> */}
             <a
-  href="mailto:contact@entreprise.com"
+  href="mailto:ivatis.ivatis@gmail.com"
   onClick={() => {
     setDetails(false);
     if (!closed) close();

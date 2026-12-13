@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight, Sparkles, CalendarDays, MapPin, Award } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -134,12 +133,8 @@ export function NewsUpdate() {
               <li className="flex gap-2"><CalendarDays className="w-5 h-5 text-primary shrink-0" /><span><strong>Date limite de pré-inscription :</strong> 30 décembre 2026 (Places limitées !)</span></li>
             </ul>
             
-            {/* <Link to="/contact" onClick={() => { setDetails(false); if (!closed) close(); }}
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-bold uppercase tracking-wider shadow-lg hover:shadow-xl transition">
-              Je me pré-inscris <ArrowRight className="w-4 h-4" />
-            </Link> */}
             <a
-  href="mailto:ivatis.ivatis@gmail.com"
+  href="https://docs.google.com/forms/d/e/1FAIpQLSc-xJz_OoNPwR3HbV7WoN_WfeYqECZbGpKxVDs4spJTbLXpKw/viewform?usp=publish-editor"
   onClick={() => {
     setDetails(false);
     if (!closed) close();
